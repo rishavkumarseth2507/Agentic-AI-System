@@ -56,13 +56,13 @@ User → Planner → Retriever → Analyzer → Writer → Stream Output
 ---
 ## 🧩 Features
 
-✔ Agent-based architecture
-✔ Async execution pipeline
-✔ Queue-based communication (Redis)
-✔ Manual batching logic
-✔ Retry & failure handling
-✔ Real-time streaming responses
-✔ Multi-step task execution
+    ✔ Agent-based architecture
+    ✔ Async execution pipeline
+    ✔ Queue-based communication (Redis)
+    ✔ Manual batching logic
+    ✔ Retry & failure handling
+    ✔ Real-time streaming responses
+    ✔ Multi-step task execution
 
 ----
 ## 🛠️ Tech Stack
@@ -122,8 +122,9 @@ POST /task
 }
 ```
 Stream Output
+```bash
 GET /stream/{task_id}
-
+```
 ----
 ## 📌 Sample Output
 event: status → planner building plan  
